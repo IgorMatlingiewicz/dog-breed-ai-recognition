@@ -1,0 +1,9 @@
+# Aplikacja (app.py). Model zapisano w Keras 3, stąd TensorFlow >= 2.16.
+tensorflow>=2.16
+gradio>=5.0
+numpy
+pillow
+
+# Tylko do notebooka treningowego poza Kaggle (na Kaggle są preinstalowane)
+# scikit-learn
+# matplotlib
