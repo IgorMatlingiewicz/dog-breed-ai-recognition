@@ -1,0 +1,64 @@
+{
+  "test_images": 1892,
+  "classes": 355,
+  "top1_accuracy": 0.662262156448203,
+  "top3_accuracy": 0.8414376321353065,
+  "top5_accuracy": 0.8863636363636364,
+  "mean_per_class_accuracy": 0.6576525821596243,
+  "random_guess_accuracy": 0.0028169014084507044,
+  "classes_with_100pct": 82,
+  "classes_with_0pct": 18,
+  "split_verified_with_training": true,
+  "model_file": "/kaggle/input/datasets/<użytkownik>/dog-breed-model-fixed/dog_breed_model_efficientnet.h5",
+  "dataset": {
+    "images": 12613,
+    "train": 8829,
+    "val": 1892,
+    "test": 1892,
+    "per_class_min": 28,
+    "per_class_max": 100,
+    "per_class_mean": 35.52957746478873,
+    "skipped_invalid": 0,
+    "source": "https://github.com/AtharvaTaras/Dog-Breeds-Dataset",
+    "commit": "7164ba68ce2902e680f92432094a3e028a878dbe",
+    "train_extra_stanford_dogs": 12720
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.2,
+      "uncertain_share": 0.05232558139534882,
+      "accuracy_when_confident": 0.6882320133853876,
+      "accuracy_when_uncertain": 0.1919191919191919
+    },
+    {
+      "threshold": 0.3,
+      "uncertain_share": 0.13742071881606766,
+      "accuracy_when_confident": 0.7224264705882353,
+      "accuracy_when_uncertain": 0.2846153846153846
+    },
+    {
+      "threshold": 0.4,
+      "uncertain_share": 0.21723044397462998,
+      "accuracy_when_confident": 0.75016880486158,
+      "accuracy_when_uncertain": 0.34549878345498786
+    },
+    {
+      "threshold": 0.5,
+      "uncertain_share": 0.313953488372093,
+      "accuracy_when_confident": 0.7819722650231125,
+      "accuracy_when_uncertain": 0.4006734006734007
+    },
+    {
+      "threshold": 0.6,
+      "uncertain_share": 0.38794926004228325,
+      "accuracy_when_confident": 0.8160621761658031,
+      "accuracy_when_uncertain": 0.4196185286103542
+    },
+    {
+      "threshold": 0.7,
+      "uncertain_share": 0.4577167019027484,
+      "accuracy_when_confident": 0.8362573099415205,
+      "accuracy_when_uncertain": 0.4561200923787529
+    }
+  ]
+}

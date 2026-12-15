@@ -1,0 +1,356 @@
+breed,test_images,accuracy,most_common_mistake
+Brazilian Tracker,5,0.000,Continental Bulldog
+Serbian Tricolour Hound,5,0.000,Serbian Hound
+Polish Hunting Dog,5,0.000,Austrian Black and Tan Hound
+Croatian Shepherd Dog,5,0.000,Mudi
+Medium-Sized Anglo-French Hound,5,0.000,French Tricolour Hound
+East Siberian Laika,5,0.000,Alaskan Malamute
+Norwegian Elkhound Black,5,0.000,Kai
+Norrbottenspitz,5,0.000,Karelian Bear Dog
+French White and Orange Hound,5,0.000,Great Anglo-French White & Orange Hound
+French Tricolour Hound,6,0.000,Great Anglo-French Tricolour Hound
+Great Anglo-French Tricolour Hound,5,0.000,French Tricolour Hound
+Grand Basset Griffon Vendeen,5,0.000,Briquet Griffon Vendeen
+Great Gascony Blue,5,0.000,Small Blue Gascony
+American Foxhound,5,0.000,Harrier
+Italian Short-Haired Segugio,6,0.000,Italian Rough-Haired Segugio
+Istrian Wire-Haired Hound,5,0.000,Istrian Short-Haired Hound
+Beagle Harrier,5,0.000,Harrier
+Tyrolean Hound,5,0.000,Canaan Dog
+Swiss Hound,6,0.167,Small Swiss Hound
+Great Anglo-French White and Black Hound,6,0.167,Great Anglo-French Tricolour Hound
+Majorca Mastiff,6,0.167,Majorca Shepherd Dog
+English Foxhound,5,0.200,American Foxhound
+Danish-Swedish Farmdog,5,0.200,Brazilian Terrier
+Billy,5,0.200,Irish Soft Coated Wheaten Terrier
+Canarian Warren Hound,5,0.200,Canaan Dog
+Prague Ratter,5,0.200,Miniature Pinscher
+Estonian Hound,5,0.200,Harrier
+Estrela Mountain Dog,5,0.200,Leonberger
+Drever,5,0.200,Austrian Pinscher
+Japanese Terrier,5,0.200,Basenji
+Small Swiss Hound,5,0.200,Swiss Hound
+Small Blue Gascony,5,0.200,Blue Gascony Basset
+Havanese,5,0.200,Tibetan Terrier
+Istrian Short-Haired Hound,5,0.200,Istrian Wire-Haired Hound
+Hokkaido,5,0.200,Akita
+Tatra Shepherd Dog,5,0.200,Kuvasz
+Valencian Terrier,5,0.200,American Staffordshire Terrier
+Hungarian Hound - Transylvanian Scent Hound,5,0.200,Austrian Black and Tan Hound
+American Cocker Spaniel,5,0.200,English Cocker Spaniel
+Atlas Mountain Dog (Aidi),5,0.200,Border Collie
+French White & Black Hound,5,0.200,French White and Orange Hound
+German Wire-Haired Pointing Dog,5,0.200,Auvergne Pointer
+Montenegrin Mountain Hound,5,0.200,Berger de Beauce
+Greyhound,5,0.200,Azawakh
+German Hound,5,0.200,Basset Hound
+Karst Shepherd Dog,5,0.200,Romanian Carpathian Shepherd Dog
+Schnauzer,6,0.333,Miniature Schnauzer
+Siberian Husky,6,0.333,Alaskan Malamute
+Hygen Hound,6,0.333,English Pointer
+Italian Pointing Dog,6,0.333,German Short-Haired Pointing Dog
+Great Anglo-French White & Orange Hound,6,0.333,Medium-Sized Anglo-French Hound
+Maremma and the Abruzzes Sheepdog,6,0.333,Pyrenean Mountain Dog
+Blue Picardy Spaniel,6,0.333,Picardy Spaniel
+Portuguese Pointing Dog,6,0.333,Kleiner Münsterländer
+Staffordshire Bull Terrier,6,0.333,American Staffordshire Terrier
+Hellenic Hound,6,0.333,Kintamani-Bali Dog
+Ariege Pointing Dog,6,0.333,Ariegeois
+Wire-Haired Pointing Griffon Korthals,6,0.333,Bohemian Wire-Haired Pointing Griffon
+Hamiltonstövare,6,0.333,Estonian Hound
+Norwegian Hound,5,0.400,Norwegian Lundehund
+Long-Haired Pyrenean Sheepdog,5,0.400,Cairn Terrier
+Korea Jindo Dog,5,0.400,Coarse-Haired Styrian Hound
+Kai,5,0.400,Saint Miguel Cattle Dog
+Mudi,5,0.400,Border Collie
+Serbian Hound,5,0.400,Great Dane
+Hungarian Greyhound,5,0.400,Greyhound
+Italian Rough-Haired Segugio,5,0.400,Italian Short-Haired Segugio
+Akita,5,0.400,American Akita
+Austrian Pinscher,5,0.400,German Hound
+Ariegeois,5,0.400,Artois Hound
+American Staffordshire Terrier,5,0.400,Bull Terrier
+Thai Bangkaew Dog,5,0.400,Canadian Eskimo Dog
+West Siberian Laika,5,0.400,Canaan Dog
+Irish Red and White Setter,5,0.400,Drentsche Partridge Dog
+Austrian Black and Tan Hound,5,0.400,Montenegrin Mountain Hound
+Petit Basset Griffon Vendeen,5,0.400,Grand Basset Griffon Vendeen
+Finnish Hound,5,0.400,Appenzell Cattle Dog
+Entlebuch Cattle Dog,5,0.400,Appenzell Cattle Dog
+Dutch Smoushond,5,0.400,Border Terrier
+Landseer (European Continental Type),5,0.400,English Springer Spaniel
+Portuguese Water Dog,5,0.400,Tibetan Terrier
+Pudelpointer,5,0.400,Burgos Pointing Dog
+Saluki,5,0.400,Azawakh
+Bolognese,5,0.400,Bichon Frise
+Bosnian and Herzegovinian - Croatian Shepherd Dog,5,0.400,Bosnian Broken-Haired Hound - Called Barak
+Yugoslavian Shepherd Dog - Sharplanina,5,0.400,Caucasian Shepherd Dog
+Romanian Carpathian Shepherd Dog,5,0.400,Atlas Mountain Dog (Aidi)
+Mastiff,5,0.400,Bullmastiff
+Majorca Shepherd Dog,5,0.400,Great Dane
+Spanish Water Dog,5,0.400,Puli
+Spanish Hound,5,0.400,Spanish Greyhound
+Grand Griffon Vendeen,5,0.400,Briquet Griffon Vendeen
+Rafeiro of Alentejo,6,0.500,Borzoi - Russian Hunting Sighthound
+Bulldog,6,0.500,Continental Bulldog
+Westphalian Dachsbracke,6,0.500,Drever
+Tosa,6,0.500,Bullmastiff
+Harrier,6,0.500,Beagle
+Spanish Greyhound,6,0.500,Greyhound
+French Water Dog,6,0.500,Kerry Blue Terrier
+Greenland Dog,6,0.500,Russian-European Laika
+Finnish Lapponian Dog,6,0.500,Lapponian Herder
+English Toy Terrier (Black & Tan),4,0.500,Manchester Terrier
+English Pointer,6,0.500,Auvergne Pointer
+Deutsch Stichelhaar,6,0.500,German Short-Haired Pointing Dog
+Deutsch Langhaar,6,0.500,Field Spaniel
+Dogo Argentino,6,0.500,American Staffordshire Terrier
+Dutch Schapendoes,6,0.500,Petit Basset Griffon Vendeen
+Canadian Eskimo Dog,6,0.500,Alaskan Malamute
+Caucasian Shepherd Dog,6,0.500,Leonberger
+Blue Gascony Griffon,6,0.500,Blue Gascony Basset
+Bullmastiff,5,0.600,Dogue de Bordeaux
+Russian Black Terrier,5,0.600,Bouvier des Flandres
+Presa Canario,5,0.600,Italian Cane Corso
+Russian Toy,5,0.600,Australian Terrier
+Saint Germain Pointer,5,0.600,Ariege Pointing Dog
+Blue Gascony Basset,5,0.600,Small Blue Gascony
+Bosnian Broken-Haired Hound - Called Barak,5,0.600,Otterhound
+Bourbonnais Pointing Dog,5,0.600,Ariege Pointing Dog
+Bohemian Wire-Haired Pointing Griffon,5,0.600,German Wire-Haired Pointing Dog
+Bouvier des Ardennes,5,0.600,Bouvier des Flandres
+Slovakian Chuvach,5,0.600,Kuvasz
+Skye Terrier,5,0.600,Australian Silky Terrier
+Canaan Dog,5,0.600,Australian Kelpie
+Saint Miguel Cattle Dog,5,0.600,Cimarrón Uruguayo
+Schillerstövare,5,0.600,Australian Kelpie
+Picardy Spaniel,5,0.600,Blue Picardy Spaniel
+Coarse-Haired Styrian Hound,5,0.600,Basset Fauve de Bretagne
+Romanian Mioritic Shepherd Dog,5,0.600,Old English Sheepdog
+Central Asia Shepherd Dog,5,0.600,Karelian Bear Dog
+Coton de Tulear,5,0.600,Maltese
+Hanoverian Scent Hound,5,0.600,Bavarian Mountain Scent Hound
+Transmontano Mastiff,5,0.600,Spanish Mastiff
+Irish Wolfhound,5,0.600,Australian Stumpy Tail Cattle Dog
+Irish Glen of Imaal Terrier,5,0.600,Irish Wolfhound
+Italian Cane Corso,5,0.600,Labrador Retriever
+Australian Silky Terrier,5,0.600,Australian Terrier
+Welsh Corgi (Cardigan),5,0.600,Welsh Corgi (Pembroke)
+Dachshund,5,0.600,German Pinscher
+Cimarrón Uruguayo,5,0.600,Bullmastiff
+Chinese Crested Dog,5,0.600,Canaan Dog
+German Shepherd Dog,5,0.600,Bohemian Shepherd
+German Pinscher,5,0.600,Manchester Terrier
+Frisian Water Dog,5,0.600,French Pointing Dog - Pyrenean Type
+Lakeland Terrier,5,0.600,Border Terrier
+Fawn Brittany Griffon,5,0.600,Basset Fauve de Bretagne
+Kangal Shepherd Dog,5,0.600,Majorca Mastiff
+Peruvian Hairless Dog,5,0.600,Prague Ratter
+Picardy Sheepdog,5,0.600,Catalan Sheepdog
+Norwegian Buhund,5,0.600,Norwegian Hound
+Pyrenean Sheepdog - Smooth Faced,5,0.600,Long-Haired Pyrenean Sheepdog
+Romagna Water Dog,5,0.600,Montenegrin Mountain Hound
+Catalan Sheepdog,5,0.600,Irish Glen of Imaal Terrier
+Miniature American Shepherd,5,0.600,Australian Shepherd
+Griffon Bruxellois,5,0.600,Griffon Belge
+Gascon Saintongeois,5,0.600,Ariegeois
+Great Swiss Mountain Dog,5,0.600,Entlebuch Cattle Dog
+Miniature Bull Terrier,5,0.600,Bull Terrier
+Bull Terrier,6,0.667,American Staffordshire Terrier
+Berger de Beauce,6,0.667,Australian Kelpie
+Puli,6,0.667,Komondor
+German Spitz,6,0.667,Italian Volpino
+Kromfohrländer,6,0.667,Beagle
+Kishu,6,0.667,Korea Jindo Dog
+French Pointing Dog - Pyrenean Type,6,0.667,German Short-Haired Pointing Dog
+Large Munsterlander,6,0.667,English Cocker Spaniel
+Norwegian Elkhound Grey,6,0.667,German Shepherd Dog
+Fila Brasileiro,6,0.667,Mastiff
+Field Spaniel,6,0.667,Deutsch Langhaar
+Pharaoh Hound,6,0.667,Cirneco Dell'Etna
+Artois Hound,6,0.667,Beagle
+Alaskan Malamute,6,0.667,Siberian Husky
+Hovawart,6,0.667,Brazilian Tracker
+Bavarian Mountain Scent Hound,6,0.667,Hanoverian Scent Hound
+Sussex Spaniel,6,0.667,Flat Coated Retriever
+Welsh Springer Spaniel,6,0.667,Basset Hound
+Whippet,5,0.800,Italian Sighthound
+White Swiss Shepherd Dog,5,0.800,Japanese Spitz
+Wirehaired Slovakian Pointer,5,0.800,Hungarian Wire-Haired Pointer
+Xoloitzcuintle,5,0.800,Peruvian Hairless Dog
+Swedish Lapphund,5,0.800,Finnish Lapponian Dog
+Stabijhoun,5,0.800,Border Collie
+West Highland White Terrier,5,0.800,Scottish Terrier
+Azawakh,5,0.800,Hungarian Greyhound
+Australian Shepherd,5,0.800,Miniature American Shepherd
+Beagle,5,0.800,Beagle Harrier
+Appenzell Cattle Dog,5,0.800,Great Swiss Mountain Dog
+Australian Terrier,5,0.800,Norwich Terrier
+Basset Hound,5,0.800,Medium-Sized Anglo-French Hound
+Griffon Nivernais,5,0.800,Blue Gascony Griffon
+Italian Spinone,5,0.800,Grand Basset Griffon Vendeen
+Airedale Terrier,5,0.800,Welsh Terrier
+Manchester Terrier,5,0.800,English Toy Terrier (Black & Tan)
+Griffon Belge,5,0.800,Griffon Bruxellois
+Halden Hound,5,0.800,Great Anglo-French White and Black Hound
+German Short-Haired Pointing Dog,5,0.800,Curly Coated Retriever
+Little Lion Dog,5,0.800,Polish Lowland Sheepdog
+French Spaniel,5,0.800,English Springer Spaniel
+French Bulldog,5,0.800,Bulldog
+German Spaniel,5,0.800,Deutsch Langhaar
+Hungarian Short-Haired Pointer (Vizsla),5,0.800,Hungarian Wire-Haired Pointer
+Icelandic Sheepdog,5,0.800,Finnish Lapponian Dog
+German Hunting Terrier,5,0.800,Lancashire Heeler
+Flat Coated Retriever,5,0.800,Newfoundland
+Karelian Bear Dog,5,0.800,Welsh Corgi (Cardigan)
+Kintamani-Bali Dog,5,0.800,White Swiss Shepherd Dog
+Kleiner Münsterländer,5,0.800,Deutsch Langhaar
+Lapponian Herder,5,0.800,Australian Kelpie
+Old English Sheepdog,5,0.800,Bearded Collie
+Czechoslovakian Wolfdog,5,0.800,Icelandic Sheepdog
+English Cocker Spaniel,5,0.800,Blue Picardy Spaniel
+Petit Brabançon,5,0.800,French Bulldog
+Parson Russell Terrier,5,0.800,Jack Russell Terrier
+Pekingese,5,0.800,Tibetan Spaniel
+Otterhound,5,0.800,French Water Dog
+Dobermann,5,0.800,Berger de Beauce
+Burgos Pointing Dog,5,0.800,Auvergne Pointer
+Chihuahua,5,0.800,French Bulldog
+Curly Coated Retriever,5,0.800,American Water Spaniel
+Miniature Pinscher,5,0.800,Manchester Terrier
+Chesapeake Bay Retriever,5,0.800,Labrador Retriever
+Continental Bulldog,5,0.800,Bulldog
+Cesky Terrier,5,0.800,Scottish Terrier
+Cavalier King Charles Spaniel,5,0.800,King Charles Spaniel
+Fox Terrier (Wire),5,0.800,Airedale Terrier
+English Springer Spaniel,5,0.800,Shih Tzu
+Jämthund,5,0.800,Saarloos Wolfhond
+Shih Tzu,5,0.800,Maltese
+Russian-European Laika,5,0.800,Welsh Corgi (Pembroke)
+Segugio Maremmano,5,0.800,Italian Short-Haired Segugio
+Shikoku,5,0.800,West Siberian Laika
+Sloughi,5,0.800,Spanish Greyhound
+Spanish Mastiff,5,0.800,Kangal Shepherd Dog
+South Russian Shepherd Dog,5,0.800,Little Lion Dog
+Smålandsstövare,5,0.800,Chinese Crested Dog
+Pont-Audemer Spaniel,5,0.800,Kleiner Münsterländer
+Polish Greyhound,5,0.800,Hungarian Greyhound
+Pyrenean Mountain Dog,5,0.800,Tatra Shepherd Dog
+Pyrenean Mastiff,5,0.800,St. Bernard
+Pumi,5,0.800,Bedlington Terrier
+Brazilian Terrier,5,0.800,Miniature Pinscher
+Briard,5,0.800,Catalan Sheepdog
+Briquet Griffon Vendeen,5,0.800,Petit Basset Griffon Vendeen
+Bichon Frise,5,0.800,Bolognese
+Broholmer,5,0.800,Bullmastiff
+Bohemian Shepherd,5,0.800,German Shepherd Dog
+Bloodhound,5,0.800,Fila Brasileiro
+Brittany Spaniel,5,0.800,Large Munsterlander
+Belgian Shepherd Dog,5,0.800,Dutch Shepherd Dog
+Affenpinscher,5,0.800,Bolognese
+Black and Tan Coonhound,5,0.800,Austrian Black and Tan Hound
+Bouvier des Flandres,5,0.800,Briard
+Portuguese Sheepdog,6,0.833,Bouvier des Flandres
+Poodle,6,0.833,Irish Water Spaniel
+Shetland Sheepdog,6,0.833,Collie Rough
+Slovakian Hound,6,0.833,Austrian Black and Tan Hound
+Cirneco Dell'Etna,6,0.833,Pharaoh Hound
+Norwich Terrier,6,0.833,Australian Terrier
+Labrador Retriever,6,0.833,Majorca Shepherd Dog
+Hungarian Wire-Haired Pointer,6,0.833,Hungarian Short-Haired Pointer (Vizsla)
+Swedish Vallhund,6,0.833,German Hound
+Japanese Spitz,6,0.833,Italian Volpino
+Deerhound,6,0.833,Irish Wolfhound
+Dutch Shepherd Dog,6,0.833,Australian Kelpie
+Italian Volpino,6,0.833,Eurasier
+Great Dane,6,0.833,Lakeland Terrier
+Italian Sighthound,6,0.833,Spanish Greyhound
+Australian Stumpy Tail Cattle Dog,6,0.833,Australian Cattle Dog
+Taiwan Dog,6,0.833,Australian Kelpie
+Bearded Collie,6,0.833,Polish Lowland Sheepdog
+Tibetan Spaniel,6,0.833,Pekingese
+Yakutian Laika,6,0.833,Samoyed
+Portuguese Warren Hound-Portuguese Podengo,6,0.833,Bosnian Broken-Haired Hound - Called Barak
+Gordon Setter,15,0.933,Tyrolean Hound
+Norwegian Lundehund,5,1.000,
+Drentsche Partridge Dog,5,1.000,
+Maltese,5,1.000,
+Lhasa Apso,6,1.000,
+Irish Soft Coated Wheaten Terrier,5,1.000,
+Ibizan Podenco,5,1.000,
+Irish Red Setter,5,1.000,
+Yorkshire Terrier,6,1.000,
+Leonberger,6,1.000,
+Golden Retriever,5,1.000,
+Giant Schnauzer,5,1.000,
+Irish Terrier,6,1.000,
+American Water Spaniel,5,1.000,
+Australian Cattle Dog,5,1.000,
+Tibetan Terrier,5,1.000,
+St. Bernard,5,1.000,
+Basset Fauve de Bretagne,5,1.000,
+Thai Ridgeback Dog,5,1.000,
+Welsh Corgi (Pembroke),5,1.000,
+Weimaraner,5,1.000,
+Welsh Terrier,5,1.000,
+Tibetan Mastiff,5,1.000,
+Australian Kelpie,5,1.000,
+Basenji,5,1.000,
+Alpine Dachsbracke,5,1.000,
+American Akita,5,1.000,
+Irish Water Spaniel,5,1.000,
+Auvergne Pointer,5,1.000,
+Jack Russell Terrier,6,1.000,
+Japanese Chin,5,1.000,
+Rottweiler,6,1.000,
+Romanian Bucovina Shepherd,5,1.000,
+Rhodesian Ridgeback,5,1.000,
+Castro Laboreiro Dog,5,1.000,
+Cairn Terrier,5,1.000,
+Clumber Spaniel,5,1.000,
+Chow Chow,5,1.000,
+Collie Smooth,5,1.000,
+Collie Rough,5,1.000,
+Newfoundland,5,1.000,
+Nederlandse Kooikerhondje,5,1.000,
+Norman Artesien Basset,5,1.000,
+Continental Toy Spaniel,6,1.000,
+Miniature Schnauzer,6,1.000,
+Dalmatian,5,1.000,
+Dandie Dinmont Terrier,5,1.000,
+Old Danish Pointing Dog,5,1.000,
+Nova Scotia Duck Tolling Retriever,5,1.000,
+Neapolitan Mastiff,6,1.000,
+Norfolk Terrier,5,1.000,
+Lancashire Heeler,5,1.000,
+Kuvasz,6,1.000,
+King Charles Spaniel,5,1.000,
+Kerry Blue Terrier,15,1.000,
+Finnish Spitz,5,1.000,
+Komondor,5,1.000,
+Fox Terrier (Smooth),15,1.000,
+English Setter,5,1.000,
+Eurasier,5,1.000,
+Dogue de Bordeaux,6,1.000,
+Polish Hound,5,1.000,
+Poitevin,5,1.000,
+Boxer,5,1.000,
+Schipperke,5,1.000,
+Samoyed,5,1.000,
+Saarloos Wolfhond,5,1.000,
+Shar Pei,5,1.000,
+Shiba,6,1.000,
+Scottish Terrier,5,1.000,
+Sealyham Terrier,5,1.000,
+Posavatz Hound,5,1.000,
+Polish Lowland Sheepdog,5,1.000,
+Pug,6,1.000,
+Porcelaine,5,1.000,
+Border Collie,5,1.000,
+Boston Terrier,5,1.000,
+Border Terrier,5,1.000,
+Borzoi - Russian Hunting Sighthound,5,1.000,
+Bernese Mountain Dog,5,1.000,
+Bergamasco Shepherd Dog,5,1.000,
+Bedlington Terrier,5,1.000,
+Afghan Hound,6,1.000,

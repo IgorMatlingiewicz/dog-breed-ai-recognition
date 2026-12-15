@@ -1,0 +1,526 @@
+true_breed,predicted_breed,errors,test_images_of_true_breed
+Italian Short-Haired Segugio,Italian Rough-Haired Segugio,5,6
+Schnauzer,Miniature Schnauzer,4,6
+Great Gascony Blue,Small Blue Gascony,4,5
+Staffordshire Bull Terrier,American Staffordshire Terrier,4,6
+Istrian Wire-Haired Hound,Istrian Short-Haired Hound,4,5
+French White and Orange Hound,Great Anglo-French White & Orange Hound,4,5
+Estrela Mountain Dog,Leonberger,4,5
+Serbian Tricolour Hound,Serbian Hound,3,5
+French Tricolour Hound,Great Anglo-French Tricolour Hound,3,6
+Small Swiss Hound,Swiss Hound,3,5
+Hungarian Hound - Transylvanian Scent Hound,Austrian Black and Tan Hound,3,5
+American Cocker Spaniel,English Cocker Spaniel,3,5
+Blue Picardy Spaniel,Picardy Spaniel,3,6
+Great Anglo-French Tricolour Hound,French Tricolour Hound,3,5
+Siberian Husky,Alaskan Malamute,3,6
+American Foxhound,Harrier,3,5
+Petit Basset Griffon Vendeen,Grand Basset Griffon Vendeen,3,5
+Havanese,Tibetan Terrier,3,5
+Wire-Haired Pointing Griffon Korthals,Bohemian Wire-Haired Pointing Griffon,3,6
+Karst Shepherd Dog,Romanian Carpathian Shepherd Dog,3,5
+Italian Rough-Haired Segugio,Italian Short-Haired Segugio,3,5
+Entlebuch Cattle Dog,Appenzell Cattle Dog,3,5
+Grand Basset Griffon Vendeen,Briquet Griffon Vendeen,3,5
+Istrian Short-Haired Hound,Istrian Wire-Haired Hound,3,5
+Russian Black Terrier,Bouvier des Flandres,2,5
+German Spitz,Italian Volpino,2,6
+Bolognese,Bichon Frise,2,5
+Landseer (European Continental Type),English Springer Spaniel,2,5
+Pharaoh Hound,Cirneco Dell'Etna,2,6
+Bulldog,Continental Bulldog,2,6
+Norwegian Hound,Norwegian Lundehund,2,5
+Hungarian Greyhound,Greyhound,2,5
+German Shepherd Dog,Bohemian Shepherd,2,5
+French White & Black Hound,French White and Orange Hound,2,5
+Atlas Mountain Dog (Aidi),Border Collie,2,5
+Irish Red and White Setter,Drentsche Partridge Dog,2,5
+Danish-Swedish Farmdog,Brazilian Terrier,2,5
+Billy,Irish Soft Coated Wheaten Terrier,2,5
+Dogo Argentino,American Staffordshire Terrier,2,6
+Blue Gascony Basset,Small Blue Gascony,2,5
+Kai,Saint Miguel Cattle Dog,2,5
+Picardy Sheepdog,Catalan Sheepdog,2,5
+Dutch Smoushond,Border Terrier,2,5
+Bull Terrier,American Staffordshire Terrier,2,6
+Presa Canario,Italian Cane Corso,2,5
+Alaskan Malamute,Siberian Husky,2,6
+Great Anglo-French White and Black Hound,Great Anglo-French Tricolour Hound,2,6
+Medium-Sized Anglo-French Hound,French Tricolour Hound,2,5
+Croatian Shepherd Dog,Mudi,2,5
+Welsh Corgi (Cardigan),Welsh Corgi (Pembroke),2,5
+Finnish Lapponian Dog,Lapponian Herder,2,6
+Akita,American Akita,2,5
+Small Blue Gascony,Blue Gascony Basset,2,5
+Transmontano Mastiff,Spanish Mastiff,2,5
+Majorca Mastiff,Majorca Shepherd Dog,2,6
+Portuguese Pointing Dog,Kleiner Münsterländer,2,6
+Caucasian Shepherd Dog,Leonberger,2,6
+Kishu,Korea Jindo Dog,2,6
+Saluki,Azawakh,2,5
+Yugoslavian Shepherd Dog - Sharplanina,Caucasian Shepherd Dog,2,5
+Thai Bangkaew Dog,Canadian Eskimo Dog,2,5
+Bosnian Broken-Haired Hound - Called Barak,Otterhound,2,5
+Portuguese Water Dog,Tibetan Terrier,2,5
+Bavarian Mountain Scent Hound,Hanoverian Scent Hound,2,6
+Italian Pointing Dog,Italian Spinone,2,6
+Grand Basset Griffon Vendeen,Petit Basset Griffon Vendeen,2,5
+Norrbottenspitz,Karelian Bear Dog,2,5
+Italian Pointing Dog,German Short-Haired Pointing Dog,2,6
+Spanish Water Dog,Puli,2,5
+Great Anglo-French White & Orange Hound,Medium-Sized Anglo-French Hound,2,6
+Miniature Bull Terrier,Bull Terrier,2,5
+Prague Ratter,Miniature Pinscher,2,5
+Pyrenean Sheepdog - Smooth Faced,Long-Haired Pyrenean Sheepdog,2,5
+Tatra Shepherd Dog,Kuvasz,2,5
+English Toy Terrier (Black & Tan),Manchester Terrier,2,4
+Spanish Hound,Spanish Greyhound,2,5
+Sussex Spaniel,Flat Coated Retriever,2,6
+Swiss Hound,Small Swiss Hound,2,6
+Estonian Hound,Harrier,2,5
+Beagle Harrier,Harrier,2,5
+Mastiff,Bullmastiff,2,5
+Maremma and the Abruzzes Sheepdog,Pyrenean Mountain Dog,2,6
+Brazilian Terrier,Miniature Pinscher,1,5
+French Bulldog,Bulldog,1,5
+French Spaniel,English Springer Spaniel,1,5
+Lakeland Terrier,Border Terrier,1,5
+Saint Miguel Cattle Dog,Peruvian Hairless Dog,1,5
+Norwegian Elkhound Black,Swedish Lapphund,1,5
+Kintamani-Bali Dog,White Swiss Shepherd Dog,1,5
+Majorca Shepherd Dog,Majorca Mastiff,1,5
+Spanish Mastiff,Kangal Shepherd Dog,1,5
+West Siberian Laika,Canaan Dog,1,5
+Gordon Setter,Tyrolean Hound,1,15
+Great Anglo-French White & Orange Hound,Great Anglo-French Tricolour Hound,1,6
+Small Swiss Hound,Small Blue Gascony,1,5
+Serbian Hound,Great Dane,1,5
+Picardy Spaniel,Blue Picardy Spaniel,1,5
+Skye Terrier,Scottish Terrier,1,5
+Artois Hound,Beagle,1,6
+Lapponian Herder,Australian Kelpie,1,5
+Pudelpointer,Labrador Retriever,1,5
+Serbian Hound,Schillerstövare,1,5
+Bearded Collie,Polish Lowland Sheepdog,1,6
+Tosa,Mastiff,1,6
+Bohemian Shepherd,German Shepherd Dog,1,5
+Grand Griffon Vendeen,Grand Basset Griffon Vendeen,1,5
+Australian Silky Terrier,Australian Terrier,1,5
+Continental Bulldog,Bulldog,1,5
+Kai,Norwegian Elkhound Black,1,5
+Bouvier des Ardennes,Bouvier des Flandres,1,5
+Austrian Black and Tan Hound,Small Swiss Hound,1,5
+Field Spaniel,English Cocker Spaniel,1,6
+Harrier,Hamiltonstövare,1,6
+Brazilian Tracker,Fila Brasileiro,1,5
+Tatra Shepherd Dog,Pyrenean Mountain Dog,1,5
+Blue Picardy Spaniel,Poodle,1,6
+Deerhound,Irish Wolfhound,1,6
+Blue Gascony Griffon,Small Blue Gascony,1,6
+Canarian Warren Hound,Canaan Dog,1,5
+Medium-Sized Anglo-French Hound,Hanoverian Scent Hound,1,5
+French Pointing Dog - Pyrenean Type,German Short-Haired Pointing Dog,1,6
+Grand Griffon Vendeen,Italian Spinone,1,5
+American Staffordshire Terrier,Bull Terrier,1,5
+Ariege Pointing Dog,Burgos Pointing Dog,1,6
+German Wire-Haired Pointing Dog,Bohemian Wire-Haired Pointing Griffon,1,5
+Central Asia Shepherd Dog,Rafeiro of Alentejo,1,5
+Greenland Dog,Shikoku,1,6
+Tyrolean Hound,Rhodesian Ridgeback,1,5
+Croatian Shepherd Dog,Schillerstövare,1,5
+Kleiner Münsterländer,Deutsch Langhaar,1,5
+Hokkaido,Shiba,1,5
+Griffon Nivernais,Blue Gascony Griffon,1,5
+Austrian Pinscher,Norwegian Hound,1,5
+Tosa,Bullmastiff,1,6
+West Highland White Terrier,Scottish Terrier,1,5
+Kromfohrländer,Parson Russell Terrier,1,6
+Romanian Mioritic Shepherd Dog,South Russian Shepherd Dog,1,5
+Burgos Pointing Dog,Auvergne Pointer,1,5
+Billy,Miniature Schnauzer,1,5
+Finnish Hound,Hungarian Hound - Transylvanian Scent Hound,1,5
+Hokkaido,Akita,1,5
+Swedish Vallhund,German Hound,1,6
+Old English Sheepdog,Bearded Collie,1,5
+Hungarian Wire-Haired Pointer,Hungarian Short-Haired Pointer (Vizsla),1,6
+English Foxhound,Beagle,1,5
+Austrian Pinscher,German Hound,1,5
+Chesapeake Bay Retriever,Labrador Retriever,1,5
+Russian Toy,Chihuahua,1,5
+Estonian Hound,Beagle Harrier,1,5
+Bourbonnais Pointing Dog,Ariege Pointing Dog,1,5
+Grand Griffon Vendeen,Briquet Griffon Vendeen,1,5
+Maremma and the Abruzzes Sheepdog,Tatra Shepherd Dog,1,6
+Serbian Hound,Serbian Tricolour Hound,1,5
+Atlas Mountain Dog (Aidi),Austrian Pinscher,1,5
+Montenegrin Mountain Hound,Labrador Retriever,1,5
+Kromfohrländer,Beagle,1,6
+Lakeland Terrier,Otterhound,1,5
+Norwegian Elkhound Black,Karelian Bear Dog,1,5
+German Pinscher,Miniature Pinscher,1,5
+Appenzell Cattle Dog,Great Swiss Mountain Dog,1,5
+English Pointer,Auvergne Pointer,1,6
+Deutsch Langhaar,Flat Coated Retriever,1,6
+Billy,French White & Black Hound,1,5
+Italian Cane Corso,Labrador Retriever,1,5
+Valencian Terrier,American Staffordshire Terrier,1,5
+Swiss Hound,Bloodhound,1,6
+Cimarrón Uruguayo,Fila Brasileiro,1,5
+Segugio Maremmano,Italian Short-Haired Segugio,1,5
+French Water Dog,Spanish Water Dog,1,6
+Canarian Warren Hound,Hungarian Short-Haired Pointer (Vizsla),1,5
+Norwegian Buhund,Schipperke,1,5
+Hokkaido,Canadian Eskimo Dog,1,5
+Manchester Terrier,English Toy Terrier (Black & Tan),1,5
+Slovakian Chuvach,Pyrenean Mountain Dog,1,5
+Croatian Shepherd Dog,Smålandsstövare,1,5
+Mudi,Border Collie,1,5
+Coton de Tulear,Pyrenean Mountain Dog,1,5
+Rafeiro of Alentejo,Borzoi - Russian Hunting Sighthound,1,6
+Italian Cane Corso,Presa Canario,1,5
+Shetland Sheepdog,Collie Rough,1,6
+Norwegian Elkhound Black,Norwegian Elkhound Grey,1,5
+German Wire-Haired Pointing Dog,Auvergne Pointer,1,5
+Wirehaired Slovakian Pointer,Hungarian Wire-Haired Pointer,1,5
+Croatian Shepherd Dog,Posavatz Hound,1,5
+Montenegrin Mountain Hound,Berger de Beauce,1,5
+Norwegian Elkhound Grey,German Shepherd Dog,1,6
+Beagle,Beagle Harrier,1,5
+Finnish Lapponian Dog,Australian Kelpie,1,6
+Fila Brasileiro,Mastiff,1,6
+English Foxhound,Beagle Harrier,1,5
+Italian Spinone,Grand Basset Griffon Vendeen,1,5
+Cimarrón Uruguayo,Bullmastiff,1,5
+Miniature American Shepherd,Border Collie,1,5
+Wire-Haired Pointing Griffon Korthals,German Wire-Haired Pointing Dog,1,6
+Hanoverian Scent Hound,Bavarian Mountain Scent Hound,1,5
+Great Dane,Lakeland Terrier,1,6
+Pont-Audemer Spaniel,Kleiner Münsterländer,1,5
+Hamiltonstövare,Harrier,1,6
+Dutch Smoushond,Havanese,1,5
+Cavalier King Charles Spaniel,King Charles Spaniel,1,5
+Dachshund,Tyrolean Hound,1,5
+Spanish Greyhound,Hungarian Greyhound,1,6
+Fila Brasileiro,Tosa,1,6
+Romanian Carpathian Shepherd Dog,Karst Shepherd Dog,1,5
+French White and Orange Hound,Posavatz Hound,1,5
+Norrbottenspitz,Australian Kelpie,1,5
+Hygen Hound,Posavatz Hound,1,6
+Westphalian Dachsbracke,Tyrolean Hound,1,6
+Long-Haired Pyrenean Sheepdog,Komondor,1,5
+Frisian Water Dog,French Pointing Dog - Pyrenean Type,1,5
+Dutch Schapendoes,Portuguese Sheepdog,1,6
+Yugoslavian Shepherd Dog - Sharplanina,Estrela Mountain Dog,1,5
+Romanian Carpathian Shepherd Dog,Pyrenean Mastiff,1,5
+Norrbottenspitz,West Siberian Laika,1,5
+Catalan Sheepdog,Irish Glen of Imaal Terrier,1,5
+Bichon Frise,Bolognese,1,5
+Pumi,Bedlington Terrier,1,5
+Thai Bangkaew Dog,Chow Chow,1,5
+Prague Ratter,German Pinscher,1,5
+Drever,Westphalian Dachsbracke,1,5
+Rafeiro of Alentejo,Pyrenean Mastiff,1,6
+Long-Haired Pyrenean Sheepdog,Catalan Sheepdog,1,5
+Siberian Husky,Kintamani-Bali Dog,1,6
+Polish Hunting Dog,Polish Hound,1,5
+Deutsch Stichelhaar,Wire-Haired Pointing Griffon Korthals,1,6
+French Water Dog,Portuguese Water Dog,1,6
+Drever,Austrian Pinscher,1,5
+Canaan Dog,Australian Kelpie,1,5
+Portuguese Pointing Dog,American Staffordshire Terrier,1,6
+Tyrolean Hound,Hanoverian Scent Hound,1,5
+Brazilian Tracker,Golden Retriever,1,5
+Ariegeois,Artois Hound,1,5
+Great Anglo-French White and Black Hound,French White & Black Hound,1,6
+Artois Hound,Tyrolean Hound,1,6
+Czechoslovakian Wolfdog,Icelandic Sheepdog,1,5
+Majorca Shepherd Dog,Great Dane,1,5
+Austrian Pinscher,Labrador Retriever,1,5
+Ariege Pointing Dog,Porcelaine,1,6
+Montenegrin Mountain Hound,Serbian Hound,1,5
+Polish Greyhound,Hungarian Greyhound,1,5
+Dobermann,Berger de Beauce,1,5
+Bolognese,Bouvier des Flandres,1,5
+Black and Tan Coonhound,Austrian Black and Tan Hound,1,5
+Norwegian Elkhound Black,Kai,1,5
+Deutsch Stichelhaar,German Short-Haired Pointing Dog,1,6
+Berger de Beauce,Australian Kelpie,1,6
+Deutsch Langhaar,Field Spaniel,1,6
+Little Lion Dog,Polish Lowland Sheepdog,1,5
+Majorca Mastiff,American Staffordshire Terrier,1,6
+Spanish Hound,Ibizan Podenco,1,5
+Drever,Hygen Hound,1,5
+Field Spaniel,Deutsch Langhaar,1,6
+Akita,Golden Retriever,1,5
+Polish Hunting Dog,Austrian Black and Tan Hound,1,5
+American Cocker Spaniel,King Charles Spaniel,1,5
+German Hunting Terrier,Lancashire Heeler,1,5
+West Siberian Laika,Korea Jindo Dog,1,5
+Hygen Hound,French White and Orange Hound,1,6
+Pyrenean Mastiff,St. Bernard,1,5
+Karst Shepherd Dog,Hovawart,1,5
+Great Swiss Mountain Dog,Entlebuch Cattle Dog,1,5
+Drever,Beagle,1,5
+Mudi,Croatian Shepherd Dog,1,5
+Istrian Short-Haired Hound,Saint Germain Pointer,1,5
+Flat Coated Retriever,Newfoundland,1,5
+Hellenic Hound,Kintamani-Bali Dog,1,6
+Hygen Hound,English Pointer,1,6
+Xoloitzcuintle,Peruvian Hairless Dog,1,5
+Norrbottenspitz,East Siberian Laika,1,5
+Westphalian Dachsbracke,Drever,1,6
+Jämthund,Saarloos Wolfhond,1,5
+Tyrolean Hound,Hellenic Hound,1,5
+Taiwan Dog,Australian Kelpie,1,6
+Shikoku,West Siberian Laika,1,5
+German Pinscher,Manchester Terrier,1,5
+Korea Jindo Dog,Kishu,1,5
+Dutch Shepherd Dog,Australian Kelpie,1,6
+Large Munsterlander,English Cocker Spaniel,1,6
+Italian Sighthound,Spanish Greyhound,1,6
+Spanish Water Dog,French Water Dog,1,5
+Schillerstövare,Smålandsstövare,1,5
+Brazilian Tracker,Continental Bulldog,1,5
+Bullmastiff,Dogue de Bordeaux,1,5
+Portuguese Water Dog,French Water Dog,1,5
+Petit Brabançon,French Bulldog,1,5
+Peruvian Hairless Dog,Xoloitzcuintle,1,5
+Bouvier des Ardennes,Mudi,1,5
+Labrador Retriever,Majorca Shepherd Dog,1,6
+Pyrenean Mountain Dog,Tatra Shepherd Dog,1,5
+Brazilian Tracker,Portuguese Warren Hound-Portuguese Podengo,1,5
+Korea Jindo Dog,Coarse-Haired Styrian Hound,1,5
+Basset Hound,Medium-Sized Anglo-French Hound,1,5
+Maremma and the Abruzzes Sheepdog,Golden Retriever,1,6
+Australian Terrier,Norwich Terrier,1,5
+Japanese Terrier,Basenji,1,5
+Canarian Warren Hound,Pharaoh Hound,1,5
+Great Anglo-French White & Orange Hound,French Tricolour Hound,1,6
+Ariege Pointing Dog,Ariegeois,1,6
+Irish Wolfhound,Australian Stumpy Tail Cattle Dog,1,5
+Griffon Belge,Griffon Bruxellois,1,5
+Slovakian Chuvach,Kuvasz,1,5
+Japanese Terrier,Italian Sighthound,1,5
+Brittany Spaniel,Large Munsterlander,1,5
+Romanian Mioritic Shepherd Dog,Old English Sheepdog,1,5
+Welsh Springer Spaniel,English Springer Spaniel,1,6
+Briquet Griffon Vendeen,Petit Basset Griffon Vendeen,1,5
+Rafeiro of Alentejo,St. Bernard,1,6
+Portuguese Warren Hound-Portuguese Podengo,Bosnian Broken-Haired Hound - Called Barak,1,6
+Dutch Schapendoes,Tibetan Terrier,1,6
+Norwegian Elkhound Grey,Norwegian Elkhound Black,1,6
+Pekingese,Tibetan Spaniel,1,5
+Polish Hunting Dog,Small Swiss Hound,1,5
+Bosnian and Herzegovinian - Croatian Shepherd Dog,German Spaniel,1,5
+Affenpinscher,Bolognese,1,5
+Hovawart,Golden Retriever,1,6
+Polish Hunting Dog,German Pinscher,1,5
+Gascon Saintongeois,Great Anglo-French White and Black Hound,1,5
+Serbian Tricolour Hound,Hungarian Short-Haired Pointer (Vizsla),1,5
+Irish Red and White Setter,Irish Red Setter,1,5
+Belgian Shepherd Dog,Dutch Shepherd Dog,1,5
+Saluki,Central Asia Shepherd Dog,1,5
+Frisian Water Dog,Stabijhoun,1,5
+Portuguese Sheepdog,Bouvier des Flandres,1,6
+German Wire-Haired Pointing Dog,Deutsch Stichelhaar,1,5
+Polish Hunting Dog,Slovakian Hound,1,5
+English Springer Spaniel,Shih Tzu,1,5
+Karelian Bear Dog,Welsh Corgi (Cardigan),1,5
+Romagna Water Dog,Poodle,1,5
+Bosnian and Herzegovinian - Croatian Shepherd Dog,Pyrenean Mountain Dog,1,5
+Parson Russell Terrier,Jack Russell Terrier,1,5
+West Siberian Laika,Siberian Husky,1,5
+German Spaniel,Deutsch Langhaar,1,5
+Berger de Beauce,German Hunting Terrier,1,6
+Ariegeois,Great Swiss Mountain Dog,1,5
+German Hound,Westphalian Dachsbracke,1,5
+Hungarian Greyhound,Spanish Greyhound,1,5
+Hygen Hound,Portuguese Pointing Dog,1,6
+Deutsch Langhaar,Pudelpointer,1,6
+Great Anglo-French White and Black Hound,Poitevin,1,6
+Majorca Mastiff,Staffordshire Bull Terrier,1,6
+Bloodhound,Fila Brasileiro,1,5
+Danish-Swedish Farmdog,Beagle,1,5
+Bohemian Wire-Haired Pointing Griffon,Wire-Haired Pointing Griffon Korthals,1,5
+Majorca Mastiff,Presa Canario,1,6
+Sloughi,Spanish Greyhound,1,5
+Hungarian Short-Haired Pointer (Vizsla),Hungarian Wire-Haired Pointer,1,5
+Canadian Eskimo Dog,Chihuahua,1,6
+Deutsch Stichelhaar,German Wire-Haired Pointing Dog,1,6
+Saint Miguel Cattle Dog,Cimarrón Uruguayo,1,5
+American Foxhound,Poitevin,1,5
+Bosnian and Herzegovinian - Croatian Shepherd Dog,Bosnian Broken-Haired Hound - Called Barak,1,5
+Hokkaido,Kishu,1,5
+Norwegian Buhund,Norwegian Hound,1,5
+Chihuahua,French Bulldog,1,5
+Cirneco Dell'Etna,Pharaoh Hound,1,6
+Miniature American Shepherd,Australian Shepherd,1,5
+Japanese Terrier,French Bulldog,1,5
+Fawn Brittany Griffon,Basset Fauve de Bretagne,1,5
+Smålandsstövare,Chinese Crested Dog,1,5
+Medium-Sized Anglo-French Hound,Great Anglo-French White and Black Hound,1,5
+Kangal Shepherd Dog,Mastiff,1,5
+Hanoverian Scent Hound,German Hound,1,5
+American Staffordshire Terrier,Staffordshire Bull Terrier,1,5
+Valencian Terrier,Labrador Retriever,1,5
+Istrian Wire-Haired Hound,Briquet Griffon Vendeen,1,5
+French Water Dog,Kerry Blue Terrier,1,6
+Irish Glen of Imaal Terrier,Weimaraner,1,5
+Yakutian Laika,Samoyed,1,6
+Shih Tzu,Maltese,1,5
+Finnish Hound,Appenzell Cattle Dog,1,5
+German Hound,Harrier,1,5
+Great Swiss Mountain Dog,Finnish Hound,1,5
+Broholmer,Bullmastiff,1,5
+Bouvier des Flandres,Briard,1,5
+Atlas Mountain Dog (Aidi),Nova Scotia Duck Tolling Retriever,1,5
+Halden Hound,Great Anglo-French White and Black Hound,1,5
+Greyhound,Saluki,1,5
+German Wire-Haired Pointing Dog,German Short-Haired Pointing Dog,1,5
+Griffon Bruxellois,Griffon Belge,1,5
+Canarian Warren Hound,Ibizan Podenco,1,5
+Tyrolean Hound,Slovakian Hound,1,5
+Whippet,Italian Sighthound,1,5
+French Tricolour Hound,Fawn Brittany Griffon,1,6
+Austrian Black and Tan Hound,Montenegrin Mountain Hound,1,5
+Picardy Spaniel,German Spaniel,1,5
+Icelandic Sheepdog,Finnish Lapponian Dog,1,5
+Gascon Saintongeois,Ariegeois,1,5
+Spanish Greyhound,Whippet,1,6
+Greyhound,Azawakh,1,5
+Hungarian Hound - Transylvanian Scent Hound,Rottweiler,1,5
+Hamiltonstövare,Schillerstövare,1,6
+Norwegian Hound,Jämthund,1,5
+East Siberian Laika,Canadian Eskimo Dog,1,5
+English Cocker Spaniel,Blue Picardy Spaniel,1,5
+Kangal Shepherd Dog,Majorca Mastiff,1,5
+Danish-Swedish Farmdog,French Spaniel,1,5
+Small Blue Gascony,Great Gascony Blue,1,5
+English Pointer,Great Anglo-French White & Orange Hound,1,6
+Beagle Harrier,Finnish Hound,1,5
+Schillerstövare,Australian Kelpie,1,5
+Swiss Hound,Italian Rough-Haired Segugio,1,6
+Greyhound,Whippet,1,5
+South Russian Shepherd Dog,Little Lion Dog,1,5
+Coarse-Haired Styrian Hound,Basset Fauve de Bretagne,1,5
+Slovakian Hound,Austrian Black and Tan Hound,1,6
+Harrier,Beagle,1,6
+Great Anglo-French White and Black Hound,French White and Orange Hound,1,6
+French White & Black Hound,Great Anglo-French White and Black Hound,1,5
+Montenegrin Mountain Hound,Dobermann,1,5
+Hovawart,Brazilian Tracker,1,6
+Brazilian Tracker,Small Blue Gascony,1,5
+Bulldog,Staffordshire Bull Terrier,1,6
+Stabijhoun,Border Collie,1,5
+Bohemian Wire-Haired Pointing Griffon,German Wire-Haired Pointing Dog,1,5
+Swiss Hound,Hamiltonstövare,1,6
+Skye Terrier,Australian Silky Terrier,1,5
+Curly Coated Retriever,American Water Spaniel,1,5
+Dachshund,German Pinscher,1,5
+Azawakh,Hungarian Greyhound,1,5
+English Foxhound,Medium-Sized Anglo-French Hound,1,5
+French Pointing Dog - Pyrenean Type,Havanese,1,6
+Dogo Argentino,Central Asia Shepherd Dog,1,6
+Great Gascony Blue,Blue Gascony Basset,1,5
+Prague Ratter,English Toy Terrier (Black & Tan),1,5
+Russian Toy,Australian Terrier,1,5
+Blue Gascony Griffon,Great Gascony Blue,1,6
+Spanish Greyhound,Greyhound,1,6
+Bourbonnais Pointing Dog,French Pointing Dog - Pyrenean Type,1,5
+Beagle Harrier,Beagle,1,5
+Ariege Pointing Dog,Saint Germain Pointer,1,6
+Japanese Spitz,Italian Volpino,1,6
+Blue Gascony Griffon,Blue Gascony Basset,1,6
+Cesky Terrier,Scottish Terrier,1,5
+Hellenic Hound,Schillerstövare,1,6
+Finnish Hound,Beagle,1,5
+White Swiss Shepherd Dog,Japanese Spitz,1,5
+Irish Wolfhound,Deerhound,1,5
+Great Anglo-French Tricolour Hound,French White and Orange Hound,1,5
+Austrian Black and Tan Hound,Slovakian Hound,1,5
+Russian-European Laika,Welsh Corgi (Pembroke),1,5
+Australian Shepherd,Miniature American Shepherd,1,5
+American Staffordshire Terrier,Italian Sighthound,1,5
+Tibetan Spaniel,Pekingese,1,6
+Welsh Springer Spaniel,Basset Hound,1,6
+Majorca Shepherd Dog,Schipperke,1,5
+French White & Black Hound,French Bulldog,1,5
+Greenland Dog,Siberian Husky,1,6
+Mudi,Scottish Terrier,1,5
+Norwegian Elkhound Black,Norwegian Hound,1,5
+Poodle,Irish Water Spaniel,1,6
+Saint Germain Pointer,Istrian Wire-Haired Hound,1,5
+Norwich Terrier,Australian Terrier,1,6
+Great Anglo-French Tricolour Hound,Great Anglo-French White and Black Hound,1,5
+Korea Jindo Dog,Shiba,1,5
+Portuguese Pointing Dog,Rhodesian Ridgeback,1,6
+Medium-Sized Anglo-French Hound,Poitevin,1,5
+Tyrolean Hound,Canaan Dog,1,5
+Italian Volpino,Eurasier,1,6
+Small Blue Gascony,Blue Gascony Griffon,1,5
+East Siberian Laika,Alaskan Malamute,1,5
+German Hound,German Shepherd Dog,1,5
+Otterhound,French Water Dog,1,5
+Australian Silky Terrier,Yorkshire Terrier,1,5
+English Foxhound,American Foxhound,1,5
+Romagna Water Dog,Montenegrin Mountain Hound,1,5
+Tatra Shepherd Dog,Slovakian Chuvach,1,5
+Central Asia Shepherd Dog,Karelian Bear Dog,1,5
+Landseer (European Continental Type),Pyrenean Mastiff,1,5
+Long-Haired Pyrenean Sheepdog,Cairn Terrier,1,5
+Canadian Eskimo Dog,Alaskan Malamute,1,6
+Peruvian Hairless Dog,Prague Ratter,1,5
+Catalan Sheepdog,Portuguese Sheepdog,1,5
+American Foxhound,Hamiltonstövare,1,5
+Chinese Crested Dog,Canaan Dog,1,5
+German Short-Haired Pointing Dog,Curly Coated Retriever,1,5
+Havanese,Bolognese,1,5
+Caucasian Shepherd Dog,Estrela Mountain Dog,1,6
+Airedale Terrier,Welsh Terrier,1,5
+Puli,Newfoundland,1,6
+East Siberian Laika,West Siberian Laika,1,5
+Saint Germain Pointer,Ariege Pointing Dog,1,5
+Miniature Pinscher,Manchester Terrier,1,5
+East Siberian Laika,Hokkaido,1,5
+Chinese Crested Dog,Italian Volpino,1,5
+Valencian Terrier,Parson Russell Terrier,1,5
+Canadian Eskimo Dog,Siberian Husky,1,6
+Greyhound,Spanish Greyhound,1,5
+Beagle Harrier,American Foxhound,1,5
+French Tricolour Hound,Great Anglo-French White & Orange Hound,1,6
+Estonian Hound,Finnish Hound,1,5
+Fox Terrier (Wire),Airedale Terrier,1,5
+Dutch Schapendoes,Petit Basset Griffon Vendeen,1,6
+Pudelpointer,Pumi,1,5
+Hellenic Hound,Montenegrin Mountain Hound,1,6
+Serbian Tricolour Hound,German Hunting Terrier,1,5
+Griffon Bruxellois,Shih Tzu,1,5
+Romanian Carpathian Shepherd Dog,Atlas Mountain Dog (Aidi),1,5
+French Tricolour Hound,Great Anglo-French White and Black Hound,1,6
+German Hound,Basset Hound,1,5
+Pudelpointer,Burgos Pointing Dog,1,5
+Hellenic Hound,Serbian Hound,1,6
+Greenland Dog,Russian-European Laika,1,6
+Australian Stumpy Tail Cattle Dog,Australian Cattle Dog,1,6
+Valencian Terrier,West Highland White Terrier,1,5
+Canaan Dog,Whippet,1,5
+Puli,Komondor,1,6
+English Pointer,Old Danish Pointing Dog,1,6
+Mastiff,Neapolitan Mastiff,1,5
+Hamiltonstövare,Estonian Hound,1,6
+Coarse-Haired Styrian Hound,Catalan Sheepdog,1,5
+Briard,Catalan Sheepdog,1,5
+Westphalian Dachsbracke,Giant Schnauzer,1,6
+East Siberian Laika,Saarloos Wolfhond,1,5
+Swedish Lapphund,Finnish Lapponian Dog,1,5
+Italian Short-Haired Segugio,Montenegrin Mountain Hound,1,6
+Bullmastiff,Mastiff,1,5
+Hamiltonstövare,Smålandsstövare,1,6
+Coton de Tulear,Maltese,1,5
+Ariegeois,Blue Gascony Basset,1,5
+Japanese Terrier,Samoyed,1,5
+Irish Glen of Imaal Terrier,Irish Wolfhound,1,5
+Large Munsterlander,Kleiner Münsterländer,1,6
+Tosa,Dogue de Bordeaux,1,6
+Harrier,Hygen Hound,1,6
+Fawn Brittany Griffon,Golden Retriever,1,5
