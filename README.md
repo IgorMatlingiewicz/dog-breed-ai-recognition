@@ -1,6 +1,17 @@
+---
+title: AI Dog Breed Recognizer 🐕
+sdk: gradio
+sdk_version: 5.49.1
+python_version: "3.11"
+app_file: app.py
+short_description: Rozpoznawanie 355 ras psów FCI (EfficientNetB3)
+---
+
 # AI Dog Breed Recognizer: rozpoznawanie 355 ras psów
 
 Aplikacja webowa, która na podstawie zdjęcia rozpoznaje rasę psa. Zamiast popularnego zbioru Stanford Dogs (120 ras) model rozpoznaje **355 ras uznanych przez FCI**, w tym wiele rzadkich i bardzo do siebie podobnych.
+
+**Demo online:** https://huggingface.co/spaces/IgorMatlingiewicz/dog-breed-ai-recognition (Hugging Face Spaces, darmowe CPU; pierwsze uruchomienie po uśpieniu trwa ok. 1 min).
 
 ## Co robi aplikacja
 
@@ -28,15 +39,48 @@ Zbiór 355 ras ma mało zdjęć na rasę, przez co obecny model myli nawet popul
 
 Trening odbywa się w **Kaggle Notebooks** (GPU), patrz [notebooks/dog_breed_training_kaggle.ipynb](notebooks/dog_breed_training_kaggle.ipynb). Notebook zawiera też ewaluację (top-1 i top-3 accuracy, najczęściej mylone rasy, analiza progu pewności) i eksportuje pliki potrzebne aplikacji.
 
+## Wyniki
+
+Zbiór testowy: **1892 zdjęcia** (15% zbioru, stratyfikowany podział 70/15/15, seed 42), nieużywane w treningu ani do wyboru modelu. Pełny raport: [results/metrics.md](results/metrics.md).
+
+| Metryka | Wynik |
+|---|---|
+| Top-1 accuracy | **66.2%** |
+| Top-3 accuracy | **84.1%** |
+| Top-5 accuracy | 88.6% |
+| Średnia accuracy na rasę | 65.8% |
+| Losowe zgadywanie (1/355) | 0.3% |
+| Rasy rozpoznane w 100% / w 0% | 82 / 18 |
+
+Próg pewności 50% użyty w aplikacji oznacza jako „rasa niepewna” 31% zdjęć testowych. Gdy model jest pewny, ma rację w **78%** przypadków, gdy niepewny tylko w 40% (pełna tabela progów w raporcie).
+
+![Accuracy](results/accuracy_summary.png)
+
+Najczęściej mylone są rasy blisko spokrewnione, np. Schnauzer → Miniature Schnauzer, Staffordshire Bull Terrier → American Staffordshire Terrier, Italian Short-Haired → Rough-Haired Segugio.
+
+## Ograniczenia
+
+- **Podobne rasy.** Model myli rasy, które różnią się głównie rozmiarem lub sierścią, także popularne, np. **beagle → beagle harrier**, sznaucer → sznaucer miniaturowy. Dlatego aplikacja pokazuje top-3, a top-3 accuracy (84%) jest dużo wyższa niż top-1 (66%).
+- **Mało danych.** Średnio ok. 25 zdjęć treningowych na rasę (28-100 zdjęć na rasę w całym zbiorze). Widać przeuczenie: ok. 91% accuracy na treningu wobec ok. 66% na walidacji. 18 rzadkich ras nie zostało rozpoznanych ani razu na teście.
+- **Duplikaty w zbiorze.** Według autora zbioru ok. 2-7% zdjęć to duplikaty, więc część zdjęć testowych może mieć kopie w treningu i wynik może być nieco zawyżony.
+- **Mieszańce i rasy spoza listy.** Model zawsze wybiera jedną z 355 ras FCI. Mieszańca rozpozna najwyżej jako „rasa niepewna” z podobnymi rasami.
+- **Wykrywanie psa** opiera się na ogólnym modelu ImageNet i progu 50%. Nietypowe ujęcia (np. sam fragment psa, rysunek) mogą zostać odrzucone, a zwierzęta podobne do psa (wilk, lis) mogą przejść dalej.
+- **Jeden pies na zdjęciu.** Przy kilku psach wynik dotyczy całego obrazu, a nie poszczególnych psów.
+- **Demo na darmowym CPU** w Hugging Face Spaces: predykcja trwa 1-3 s, a uśpiony Space startuje ok. minuty.
+
 ## Struktura repozytorium
 
 | Plik | Opis |
 |---|---|
 | `app.py` | aplikacja Gradio |
-| `dog_breed_model_efficientnet.h5` | wytrenowany model (Git LFS, ~113 MB) |
+| `dog_breed_model_efficientnet.h5` | wytrenowany model (Git LFS, ~46 MB) |
 | `class_names.json` | nazwy 355 klas w kolejności wyjść modelu |
 | `breed_descriptions_simple.csv` | nazwa wyświetlana, krótki opis i link do Wikipedii dla każdej rasy |
-| `notebooks/dog_breed_training_kaggle.ipynb` | trening i ewaluacja modelu w Kaggle |
+| `notebooks/dog_breed_training_kaggle.ipynb` | trening modelu w Kaggle |
+| `notebooks/evaluate_model_kaggle.ipynb` | ewaluacja na zbiorze testowym, generuje `results/` |
+| `results/` | metryki, wykresy i tabele z ewaluacji |
+| `scripts/export_flat_h5.py` | eksport modelu do `.h5` zgodnego z Keras 3.10+ |
+| `scripts/deploy_hf_space.py` | wdrożenie aplikacji na Hugging Face Spaces |
 | `test_predict.py` | test modelu w konsoli, bez interfejsu webowego |
 | `requirements.txt` | zależności |
 
@@ -60,6 +104,19 @@ Aplikacja uruchomi się pod adresem http://127.0.0.1:7860. Przy pierwszym urucho
 
 Progi można zmienić bez edycji kodu: `DOG_THRESHOLD` (domyślnie 0.5) i `CONFIDENCE_THRESHOLD` (domyślnie 0.5), np. w PowerShell: `$env:CONFIDENCE_THRESHOLD="0.4"; python app.py`.
 
+## Wdrożenie na Hugging Face Spaces
+
+Aplikacja działa w Spaces bez zmian w kodzie: nagłówek YAML na początku tego pliku konfiguruje Space (Gradio, `app.py`), a zależności instalują się z `requirements.txt`. Model (~46 MB) trafia do Space'a jako plik LFS.
+
+```bash
+git lfs pull                      # upewnij się, że model nie jest tylko wskaźnikiem LFS
+pip install huggingface_hub
+huggingface-cli login             # token z uprawnieniem "write"
+python scripts/deploy_hf_space.py IgorMatlingiewicz/dog-breed-ai-recognition
+```
+
+Skrypt tworzy Space przy pierwszym uruchomieniu i aktualizuje go przy kolejnych, wysyłając tylko pliki potrzebne aplikacji. Build trwa kilka minut, postęp widać w zakładce *Logs* Space'a. Space jest zapasowym demem, gdyby lokalne uruchomienie zawiodło.
+
 ## Testowanie
 
 Szybki test bez przeglądarki: skrypt przepuszcza zdjęcia przez tę samą funkcję co aplikacja i wypisuje wynik.
@@ -71,9 +128,13 @@ python test_predict.py folder_ze_zdjeciami/
 
 Warto sprawdzić: popularne rasy, rzadkie rasy, mieszańce, zdjęcia bez psa (kot, samochód, człowiek) i zdjęcia z kilkoma psami.
 
-## Ponowny trening
 
-1. Utwórz nowy notebook w Kaggle i zaimportuj `notebooks/dog_breed_training_kaggle.ipynb`.
-2. *Add Input*: dodaj zbiór zdjęć 355 ras psów (jeden podfolder na rasę) i, opcjonalnie, Stanford Dogs Dataset; włącz akcelerator GPU.
-3. Uruchom wszystkie komórki.
-4. Z zakładki *Output* pobierz `dog_breed_model_efficientnet.h5` i `class_names.json` i podmień je w repozytorium.
+
+## Zespół i podział pracy
+
+| Osoba | Zakres prac |
+|---|---|
+| Igor Matlingiewicz | start projektu: przygotowanie danych, trening modelu EfficientNetB3 w Kaggle, aplikacja Gradio (`app.py`), wykrywanie psa, opisy ras |
+| Alicja Gołos | ewaluacja modelu: ponowny trening, wyniki na potwierdzonym zbiorze testowym, raport w `results/` |
+| Konrad Salej| wdrożenie na Hugging Face Spaces, README|
+| Nadia Domagała| testy aplikacji na własnych zdjęciach i opisanie ich wyników|
