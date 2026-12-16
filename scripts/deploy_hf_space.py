@@ -8,6 +8,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPACE_FILES = [
     "README.md",
     "app.py",
+    "requirements.txt",
     "dog_breed_model_efficientnet.h5",
     "class_names.json",
     "breed_descriptions_simple.csv",
