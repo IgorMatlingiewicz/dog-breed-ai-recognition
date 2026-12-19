@@ -1,0 +1,373 @@
+Loading AI models (this might take a few seconds)...
+======================================================================
+01_labrador_retriever.jpg
+   52.2%  Labrador Retriever
+   14.5%  Saint Miguel Cattle Dog
+    5.7%  Italian Cane Corso
+
+  ### Recognized breed
+  
+  **Labrador Retriever** (52%)
+  
+  Labrador Retriever is a retriever-type breed, commonly associated with friendly temperament, trainability, and active family life.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Labrador%20Retriever%20dog%20breed)
+======================================================================
+02_golden_retriever.jpg
+   12.2%  Kuvasz
+   12.0%  Golden Retriever
+   10.5%  Pyrenean Mastiff
+
+  ### Dog detected, but the breed is uncertain
+  
+  The breed model is not confident enough (best match: 12%, required: 50%). It may be a mixed-breed dog, a breed outside the 355 known breeds, or the photo may be unclear.
+  
+  Most similar breeds:
+  
+  - [Kuvasz](https://en.wikipedia.org/wiki/Special:Search?search=Kuvasz%20dog%20breed) (12%)
+  - [Golden Retriever](https://en.wikipedia.org/wiki/Special:Search?search=Golden%20Retriever%20dog%20breed) (12%)
+  - [Pyrenean Mastiff](https://en.wikipedia.org/wiki/Special:Search?search=Pyrenean%20Mastiff%20dog%20breed) (11%)
+======================================================================
+03_german_shepherd.jpg
+   94.3%  German Shepherd Dog
+    1.6%  German Hound
+    0.5%  German Spaniel
+
+  ### Recognized breed
+  
+  **German Shepherd Dog** (94%)
+  
+  German Shepherd Dog is a herding or working breed, usually known for intelligence, alertness, and a need for regular mental and physical activity.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=German%20Shepherd%20Dog%20breed)
+======================================================================
+04_beagle.jpg
+   98.3%  Beagle
+    0.9%  American Foxhound
+    0.3%  Beagle Harrier
+
+  ### Recognized breed
+  
+  **Beagle** (98%)
+  
+  Beagle is a hound-type breed, traditionally bred for hunting or scent work, and is often independent, active, and attentive to its surroundings.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Beagle%20dog%20breed)
+======================================================================
+05_french_bulldog.jpg
+   80.9%  French Bulldog
+    8.7%  Bulldog
+    2.1%  Boston Terrier
+
+  ### Recognized breed
+  
+  **French Bulldog** (81%)
+  
+  French Bulldog is a strong working or guardian-type breed, often valued for loyalty, confidence, and protective instincts.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=French%20Bulldog%20dog%20breed)
+======================================================================
+06_siberian_husky.jpg
+   55.4%  Siberian Husky
+   29.7%  Greenland Dog
+    1.7%  Akita
+
+  ### Recognized breed
+  
+  **Siberian Husky** (55%)
+  
+  Siberian Husky is a spitz or northern-type breed, often recognized for independence, endurance, thick coat, and strong character.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Siberian%20Husky%20dog%20breed)
+======================================================================
+07_dachshund.jpg
+   79.9%  Basset Hound
+    8.5%  Italian Sighthound
+    3.3%  Staffordshire Bull Terrier
+
+  ### Recognized breed
+  
+  **Basset Hound** (80%)
+  
+  Basset Hound is a hound-type breed, traditionally bred for hunting or scent work, and is often independent, active, and attentive to its surroundings.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Basset%20Hound%20dog%20breed)
+======================================================================
+08_border_collie.jpg
+   96.3%  Border Collie
+    3.1%  Collie Rough
+    0.0%  Shetland Sheepdog
+
+  ### Recognized breed
+  
+  **Border Collie** (96%)
+  
+  Border Collie is a herding or working breed, usually known for intelligence, alertness, and a need for regular mental and physical activity.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Border%20Collie%20dog%20breed)
+======================================================================
+09_poodle.jpg
+   95.2%  Poodle
+    0.5%  English Cocker Spaniel
+    0.4%  Bolognese
+
+  ### Recognized breed
+  
+  **Poodle** (95%)
+  
+  Poodle is a poodle-type breed, generally known for intelligence, trainability, and a distinctive curly coat.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Poodle%20dog%20breed)
+======================================================================
+10_yorkshire_terrier.jpg
+   97.2%  Australian Silky Terrier
+    1.3%  Yorkshire Terrier
+    0.3%  Briard
+
+  ### Recognized breed
+  
+  **Australian Silky Terrier** (97%)
+  
+  Australian Silky Terrier is a terrier-type or companion working breed, often described as lively, confident, alert, and energetic.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Australian%20Silky%20Terrier%20dog%20breed)
+======================================================================
+11_polish_lowland_sheepdog.jpg
+   92.9%  Polish Lowland Sheepdog
+    1.5%  Bearded Collie
+    1.5%  Dutch Schapendoes
+
+  ### Recognized breed
+  
+  **Polish Lowland Sheepdog** (93%)
+  
+  Polish Lowland Sheepdog is a herding or working breed, usually known for intelligence, alertness, and a need for regular mental and physical activity.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Polish%20Lowland%20Sheepdog%20dog%20breed)
+======================================================================
+12_polish_hunting_dog.jpg
+   27.7%  Austrian Black and Tan Hound
+   23.9%  Black and Tan Coonhound
+    6.4%  Small Swiss Hound
+
+  ### Dog detected, but the breed is uncertain
+  
+  The breed model is not confident enough (best match: 28%, required: 50%). It may be a mixed-breed dog, a breed outside the 355 known breeds, or the photo may be unclear.
+  
+  Most similar breeds:
+  
+  - [Austrian Black and Tan Hound](https://en.wikipedia.org/wiki/Special:Search?search=Austrian%20Black%20and%20Tan%20Hound%20dog%20breed) (28%)
+  - [Black and Tan Coonhound](https://en.wikipedia.org/wiki/Special:Search?search=Black%20and%20Tan%20Coonhound%20dog%20breed) (24%)
+  - [Small Swiss Hound](https://en.wikipedia.org/wiki/Special:Search?search=Small%20Swiss%20Hound%20dog%20breed) (6%)
+======================================================================
+13_polish_tatra_sheepdog.jpg
+   84.9%  Pyrenean Mountain Dog
+    5.7%  Pyrenean Mastiff
+    2.5%  Slovakian Chuvach
+
+  ### Recognized breed
+  
+  **Pyrenean Mountain Dog** (85%)
+  
+  Pyrenean Mountain Dog is a large working or mountain-type breed, often associated with strength, steadiness, and usefulness in demanding conditions.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Pyrenean%20Mountain%20Dog%20breed)
+======================================================================
+14_xoloitzcuintle.jpg
+   94.8%  Xoloitzcuintle
+    2.9%  Peruvian Hairless Dog
+    0.2%  Chinese Crested Dog
+
+  ### Recognized breed
+  
+  **Xoloitzcuintle** (95%)
+  
+  Xoloitzcuintle is a recognized dog breed with its own characteristic appearance, temperament, and historical purpose.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Xoloitzcuintle%20dog%20breed)
+======================================================================
+15_azawakh.jpg
+   41.4%  Azawakh
+   18.4%  Sloughi
+   10.0%  Segugio Maremmano
+
+  ### Dog detected, but the breed is uncertain
+  
+  The breed model is not confident enough (best match: 41%, required: 50%). It may be a mixed-breed dog, a breed outside the 355 known breeds, or the photo may be unclear.
+  
+  Most similar breeds:
+  
+  - [Azawakh](https://en.wikipedia.org/wiki/Special:Search?search=Azawakh%20dog%20breed) (41%)
+  - [Sloughi](https://en.wikipedia.org/wiki/Special:Search?search=Sloughi%20dog%20breed) (18%)
+  - [Segugio Maremmano](https://en.wikipedia.org/wiki/Special:Search?search=Segugio%20Maremmano%20dog%20breed) (10%)
+======================================================================
+16_lagotto_romagnolo.jpg
+   92.8%  Romagna Water Dog
+    3.0%  Spanish Water Dog
+    0.4%  Italian Pointing Dog
+
+  ### Recognized breed
+  
+  **Romagna Water Dog** (93%)
+  
+  Romagna Water Dog is a water-dog breed, traditionally used for work around water and often known for energy, intelligence, and a practical coat.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romagna%20Water%20Dog%20breed)
+======================================================================
+17_mix_young_mixed_breed.jpg
+   58.0%  German Shepherd Dog
+   12.8%  German Hound
+    2.2%  Kangal Shepherd Dog
+
+  ### Recognized breed
+  
+  **German Shepherd Dog** (58%)
+  
+  German Shepherd Dog is a herding or working breed, usually known for intelligence, alertness, and a need for regular mental and physical activity.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=German%20Shepherd%20Dog%20breed)
+======================================================================
+18_mix_mongrel.jpg
+   23.5%  Portuguese Warren Hound-Portuguese Podengo
+    8.8%  Italian Rough-Haired Segugio
+    6.4%  German Spitz
+
+  ### Dog detected, but the breed is uncertain
+  
+  The breed model is not confident enough (best match: 24%, required: 50%). It may be a mixed-breed dog, a breed outside the 355 known breeds, or the photo may be unclear.
+  
+  Most similar breeds:
+  
+  - [Portuguese Warren Hound-Portuguese Podengo](https://en.wikipedia.org/wiki/Special:Search?search=Portuguese%20Warren%20Hound-Portuguese%20Podengo%20dog%20breed) (24%)
+  - [Italian Rough-Haired Segugio](https://en.wikipedia.org/wiki/Special:Search?search=Italian%20Rough-Haired%20Segugio%20dog%20breed) (9%)
+  - [German Spitz](https://en.wikipedia.org/wiki/Special:Search?search=German%20Spitz%20dog%20breed) (6%)
+======================================================================
+19_mix_labradoodle.jpg
+    6.9%  Pudelpointer
+    6.0%  Wirehaired Slovakian Pointer
+    5.7%  Chesapeake Bay Retriever
+
+  ### Dog detected, but the breed is uncertain
+  
+  The breed model is not confident enough (best match: 7%, required: 50%). It may be a mixed-breed dog, a breed outside the 355 known breeds, or the photo may be unclear.
+  
+  Most similar breeds:
+  
+  - [Pudelpointer](https://en.wikipedia.org/wiki/Special:Search?search=Pudelpointer%20dog%20breed) (7%)
+  - [Wirehaired Slovakian Pointer](https://en.wikipedia.org/wiki/Special:Search?search=Wirehaired%20Slovakian%20Pointer%20dog%20breed) (6%)
+  - [Chesapeake Bay Retriever](https://en.wikipedia.org/wiki/Special:Search?search=Chesapeake%20Bay%20Retriever%20dog%20breed) (6%)
+======================================================================
+20_mix_dalmatian_pointer.jpg
+   69.6%  Australian Stumpy Tail Cattle Dog
+    2.5%  Australian Cattle Dog
+    2.2%  Peruvian Hairless Dog
+
+  ### Recognized breed
+  
+  **Australian Stumpy Tail Cattle Dog** (70%)
+  
+  Australian Stumpy Tail Cattle Dog is a herding or working breed, usually known for intelligence, alertness, and a need for regular mental and physical activity.
+  
+  [More about this breed on Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Australian%20Stumpy%20Tail%20Cattle%20Dog%20breed)
+======================================================================
+21_mix_street_dog_india.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 13% (required: 50%). It looks more like: **American black bear**.
+  
+  Please upload a clear photo of a dog.
+======================================================================
+22_multi_two_dogs_water.jpg
+   25.8%  Lakeland Terrier
+   15.4%  Curly Coated Retriever
+    9.5%  Labrador Retriever
+
+  ### Dog detected, but the breed is uncertain
+  
+  The breed model is not confident enough (best match: 26%, required: 50%). It may be a mixed-breed dog, a breed outside the 355 known breeds, or the photo may be unclear.
+  
+  Most similar breeds:
+  
+  - [Lakeland Terrier](https://en.wikipedia.org/wiki/Special:Search?search=Lakeland%20Terrier%20dog%20breed) (26%)
+  - [Curly Coated Retriever](https://en.wikipedia.org/wiki/Special:Search?search=Curly%20Coated%20Retriever%20dog%20breed) (15%)
+  - [Labrador Retriever](https://en.wikipedia.org/wiki/Special:Search?search=Labrador%20Retriever%20dog%20breed) (10%)
+======================================================================
+23_multi_two_puppies.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 8% (required: 50%). It looks more like: **dingo**.
+  
+  Please upload a clear photo of a dog.
+======================================================================
+24_multi_three_dogs.jpg
+   47.7%  Dobermann
+   16.2%  Montenegrin Mountain Hound
+    6.4%  Peruvian Hairless Dog
+
+  ### Dog detected, but the breed is uncertain
+  
+  The breed model is not confident enough (best match: 48%, required: 50%). It may be a mixed-breed dog, a breed outside the 355 known breeds, or the photo may be unclear.
+  
+  Most similar breeds:
+  
+  - [Dobermann](https://en.wikipedia.org/wiki/Special:Search?search=Dobermann%20dog%20breed) (48%)
+  - [Montenegrin Mountain Hound](https://en.wikipedia.org/wiki/Special:Search?search=Montenegrin%20Mountain%20Hound%20dog%20breed) (16%)
+  - [Peruvian Hairless Dog](https://en.wikipedia.org/wiki/Special:Search?search=Peruvian%20Hairless%20Dog%20breed) (6%)
+======================================================================
+25_not_dog_cat.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 2% (required: 50%). It looks more like: **Egyptian cat**.
+  
+  Please upload a clear photo of a dog.
+======================================================================
+26_not_dog_car.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 2% (required: 50%). It looks more like: **minivan**.
+  
+  Please upload a clear photo of a dog.
+======================================================================
+27_not_dog_human.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 3% (required: 50%). It looks more like: **military uniform**.
+  
+  Please upload a clear photo of a dog.
+======================================================================
+28_not_dog_wolf.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 2% (required: 50%). It looks more like: **timber wolf**.
+  
+  Please upload a clear photo of a dog.
+======================================================================
+29_not_dog_fox.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 1% (required: 50%). It looks more like: **kit fox**.
+  
+  Please upload a clear photo of a dog.
+======================================================================
+30_not_dog_teddy_bear.jpg
+  -> No dog detected
+
+  ### Probably no dog in this photo
+  
+  Dog detector: 4% (required: 50%). It looks more like: **teddy**.
+  
+  Please upload a clear photo of a dog.
