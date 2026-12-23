@@ -1,0 +1,31 @@
+file,category,expected,app_result,top3_or_detector,verdict,comment
+01_labrador_retriever.jpg,popularna,Labrador Retriever,Rasa rozpoznana,"Labrador Retriever 52%, Saint Miguel Cattle Dog 15%, Italian Cane Corso 6%",✅,"Poprawnie, choć pewność tuż nad progiem 50% (czekoladowe umaszczenie)."
+02_golden_retriever.jpg,popularna,Golden Retriever,Rasa niepewna,"Kuvasz 12%, Golden Retriever 12%, Pyrenean Mastiff 11%",⚠️,"Poprawna rasa w top-3. Zbliżenie samej głowy, model waha się między dużymi jasnymi psami."
+03_german_shepherd.jpg,popularna,Owczarek niemiecki,Rasa rozpoznana,"German Shepherd Dog 94%, German Hound 2%, German Spaniel 1%",✅,
+04_beagle.jpg,popularna,Beagle,Rasa rozpoznana,"Beagle 98%, American Foxhound 1%, Beagle Harrier 0.3%",✅,Wyraźne zdjęcie: tym razem bez pomyłki beagle → beagle harrier.
+05_french_bulldog.jpg,popularna,Buldog francuski,Rasa rozpoznana,"French Bulldog 81%, Bulldog 9%, Boston Terrier 2%",✅,
+06_siberian_husky.jpg,popularna,Siberian Husky,Rasa rozpoznana,"Siberian Husky 55%, Greenland Dog 30%, Akita 2%",✅,Druga podobna rasa północna z dużym udziałem.
+07_dachshund.jpg,popularna,Jamnik,Rasa rozpoznana (błędnie),"Basset Hound 80%, Italian Sighthound 9%, Staffordshire Bull Terrier 3%",❌,"Pewna pomyłka. Pies mały w kadrze, w szelkach, z ludźmi wokół; jamnika brak w top-3."
+08_border_collie.jpg,popularna,Border Collie,Rasa rozpoznana,"Border Collie 96%, Collie Rough 3%, Shetland Sheepdog 0%",✅,
+09_poodle.jpg,popularna,Pudel,Rasa rozpoznana,"Poodle 95%, English Cocker Spaniel 1%, Bolognese 0%",✅,
+10_yorkshire_terrier.jpg,popularna,Yorkshire Terrier,Rasa rozpoznana (błędnie),"Australian Silky Terrier 97%, Yorkshire Terrier 1%, Briard 0%",❌,Pewna pomyłka na bardzo podobną rasę; poprawna rasa dopiero na 2. miejscu.
+11_polish_lowland_sheepdog.jpg,rzadka,Polski owczarek nizinny,Rasa rozpoznana,"Polish Lowland Sheepdog 93%, Bearded Collie 2%, Dutch Schapendoes 2%",✅,
+12_polish_hunting_dog.jpg,rzadka,Gończy polski,Rasa niepewna,"Austrian Black and Tan Hound 28%, Black and Tan Coonhound 24%, Small Swiss Hound 6%",⚠️,Poprawnej rasy brak w top-3. Zgodne z ewaluacją: na teście 0% i ta sama najczęstsza pomyłka.
+13_polish_tatra_sheepdog.jpg,rzadka,Owczarek podhalański (szczenię),Rasa rozpoznana (błędnie),"Pyrenean Mountain Dog 85%, Pyrenean Mastiff 6%, Slovakian Chuvach 3%",❌,Pewna pomyłka na bardzo podobną białą rasę pasterską; szczenię utrudnia zadanie. Na teście podhalański miał tylko 20%.
+14_xoloitzcuintle.jpg,rzadka,Xoloitzcuintle,Rasa rozpoznana,"Xoloitzcuintle 95%, Peruvian Hairless Dog 3%, Chinese Crested Dog 0%",✅,
+15_azawakh.jpg,rzadka,Azawakh,Rasa niepewna,"Azawakh 41%, Sloughi 18%, Segugio Maremmano 10%",⚠️,"Top-1 poprawny, ale pewność poniżej progu 50%."
+16_lagotto_romagnolo.jpg,rzadka,Lagotto Romagnolo,Rasa rozpoznana,"Romagna Water Dog 93%, Spanish Water Dog 3%, Italian Pointing Dog 0%",✅,Romagna Water Dog to nazwa FCI rasy lagotto romagnolo.
+17_mix_young_mixed_breed.jpg,mieszaniec,Pies (mieszaniec) → oczekiwane „rasa niepewna”,Rasa rozpoznana,"German Shepherd Dog 58%, German Hound 13%, Kangal Shepherd Dog 2%",❌,"Aplikacja podaje rasę, choć to mieszaniec. Pies wygląda jak mieszaniec owczarka, więc odpowiedź jest „rozsądna”, ale zbyt pewna."
+18_mix_mongrel.jpg,mieszaniec,Pies (mieszaniec) → oczekiwane „rasa niepewna”,Rasa niepewna,"Portuguese Podengo 24%, Italian Rough-Haired Segugio 9%, German Spitz 6%",✅,
+19_mix_labradoodle.jpg,mieszaniec,Labradoodle → oczekiwane „rasa niepewna”,Rasa niepewna,"Pudelpointer 7%, Wirehaired Slovakian Pointer 6%, Chesapeake Bay Retriever 6%",✅,Labradoodle nie jest rasą FCI; bardzo niska pewność.
+20_mix_dalmatian_pointer.jpg,mieszaniec,Mieszaniec dalmatyńczyk × pointer → oczekiwane „rasa niepewna”,Rasa rozpoznana (błędnie),"Australian Stumpy Tail Cattle Dog 70%, Australian Cattle Dog 3%, Peruvian Hairless Dog 2%",❌,Pewnie podana rasa; cętkowane umaszczenie przypomina psy pasterskie z Australii.
+21_mix_street_dog_india.jpg,mieszaniec,Pies uliczny → oczekiwane „pies”,Brak psa,"Detektor psa: 13%, ImageNet: American black bear",❌,"Detektor nie znalazł psa: ciemny pies leżący w cieniu, słabo widoczny."
+22_multi_two_dogs_water.jpg,kilka psów,"Pies (2 psy, małe w kadrze)",Rasa niepewna,"Lakeland Terrier 26%, Curly Coated Retriever 15%, Labrador Retriever 10%",✅,Psy wykryte; przy małych psach w kadrze poprawnie zgłoszona niepewność.
+23_multi_two_puppies.jpg,kilka psów,Pies (2 bawiące się szczeniaki),Brak psa,"Detektor psa: 8%, ImageNet: dingo",❌,"Detektor uznał zdjęcie za dingo, a klasa dingo nie należy do 118 klas psów ImageNet, które sumuje aplikacja."
+24_multi_three_dogs.jpg,kilka psów,Pies (2 dobermany + biały owczarek szwajcarski),Rasa niepewna,"Dobermann 48%, Montenegrin Mountain Hound 16%, Peruvian Hairless Dog 6%",⚠️,"Rozsądnie: dominuje doberman (2 z 3 psów), pewność tuż pod progiem. Wynik dotyczy całego zdjęcia, a nie każdego psa."
+25_not_dog_cat.jpg,nie-pies,Brak psa (kot),Brak psa,"Detektor psa: 2%, ImageNet: Egyptian cat",✅,
+26_not_dog_car.jpg,nie-pies,Brak psa (samochód),Brak psa,"Detektor psa: 2%, ImageNet: minivan",✅,
+27_not_dog_human.jpg,nie-pies,Brak psa (ludzie),Brak psa,"Detektor psa: 3%, ImageNet: military uniform",✅,
+28_not_dog_wolf.jpg,nie-pies,Brak psa (wilk),Brak psa,"Detektor psa: 2%, ImageNet: timber wolf",✅,Wbrew obawom z README wilk nie przeszedł jako pies.
+29_not_dog_fox.jpg,nie-pies,Brak psa (lis),Brak psa,"Detektor psa: 1%, ImageNet: kit fox",✅,
+30_not_dog_teddy_bear.jpg,nie-pies,Brak psa (pluszowy miś),Brak psa,"Detektor psa: 4%, ImageNet: teddy",✅,
